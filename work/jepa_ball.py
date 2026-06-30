@@ -304,7 +304,6 @@ def main():
     path = out / "jepa_ball.png"
     fig.savefig(path, dpi=110)
     print(f"\nsaved {path}")
-    plt.show()
 
 
 if __name__ == "__main__":
