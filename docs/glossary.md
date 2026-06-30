@@ -1,8 +1,8 @@
 # Glossary — terms, defined in the context of our toys
 
-Plain-language definitions tied to the actual code (`research/dreaming_ball.py`,
-`research/jepa_ball.py`) and the site demo (`/#lab`). When a word shows up in `study.md`
-or in conversation and the meaning is fuzzy, it should be here. Companion to `study.md`.
+Plain-language definitions tied to the actual code (`work/world.py`, `work/jepa_ball.py`).
+When a word shows up in `study.md` or in conversation and the meaning is fuzzy, it should be
+here. Companion to `study.md`.
 
 ---
 
@@ -13,8 +13,8 @@ the bouncing ball it's just four numbers: `[x, y, vx, vy]` — position and velo
 entire world is 4 numbers."
 
 **Observation** — what a model is actually *shown*, which may be messier than the true state.
-In `dreaming_ball.py` the observation *is* the clean state (4 numbers). In `jepa_ball.py` the
-observation is a 16×16 **image** of the ball (two stacked frames) — higher-dimensional and
+A plain `state → next state` model would take the clean state (4 numbers); in `jepa_ball.py` the
+observation is instead a 16×16 **image** of the ball (two stacked frames) — higher-dimensional and
 redundant, closer to how the real world hands you pixels rather than tidy numbers.
 
 **World model** — a learned function that takes the current state/observation and predicts

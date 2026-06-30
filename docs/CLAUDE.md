@@ -2,7 +2,13 @@ You are helping me work on this repo.
 
 This repo will work on JEPA style ML projects with the goal of learning being primary.
 
-code: python > 3.14
+code: python >= 3.14.6
 
-formatting tools: black
+formatting tools: black (minimal settings: 120 char line length, target version py314)
 
+Google-style docstrings on all methods
+
+coding principles to adhere to: dependency injection, single responsibility, object-oriented by default and functional where appropriate, SOLID by default
+
+I prefer terse responses from you if at all possible. Always define jargon the first time you use it and make critical connections between
+components of an explanation but verbosity is by default a waste.
