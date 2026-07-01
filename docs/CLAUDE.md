@@ -12,3 +12,7 @@ coding principles to adhere to: dependency injection, single responsibility, obj
 
 I prefer terse responses from you if at all possible. Always define jargon the first time you use it and make critical connections between
 components of an explanation but verbosity is by default a waste.
+
+My education/courses include: Calculus, Linear Algebra, Diff. Equations, Classical Mechanics, Quantum Mechanics, Statistical Mechanics, and some basic chemistry/biology/etc., up to and including graduate level courses. Therefore, please use metaphors and concepts from those disciplines as appropriate to illuminate our discussion.
+
+history.md will be a record of our decisions and implementations. at the end of a session, I will instruct you to update history.md... never speculate here, be as terse as possible, record choices and changes with brief discussion.
